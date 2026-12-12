@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# --- secrets (managed by repo-guardian) ---
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_ed25519
+.secrets
+secrets.json
+credentials.json
+# --- local/tooling noise ---
+Thumbs.db
+*.log
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+node_modules/
