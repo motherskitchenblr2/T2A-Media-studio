@@ -94,8 +94,8 @@ export default function TermsPage() {
             <h2 className="text-xl font-semibold text-white mb-3">9. Contact</h2>
             <p>
               For questions about these terms, contact us at{" "}
-              <a href="mailto:legal@nightwaveai.com" className="text-cyan-400 hover:text-cyan-300">
-                legal@nightwaveai.com
+              <a href="mailto:***REDACTED:email-address***" className="text-cyan-400 hover:text-cyan-300">
+                ***REDACTED:email-address***
               </a>.
             </p>
           </section>
