@@ -72,8 +72,8 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-white mb-3">6. Contact</h2>
             <p>
               For privacy-related inquiries, contact us at{" "}
-              <a href="mailto:privacy@nightwaveai.com" className="text-cyan-400 hover:text-cyan-300">
-                privacy@nightwaveai.com
+              <a href="mailto:***REDACTED:email-address***" className="text-cyan-400 hover:text-cyan-300">
+                ***REDACTED:email-address***
               </a>.
             </p>
           </section>
